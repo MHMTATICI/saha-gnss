@@ -1,21 +1,21 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Saha GNSS — Nokta Toplayıcı</title>
+<title>Field GNSS — Point Collector</title>
 <link rel="manifest" href="manifest.json" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<meta name="apple-mobile-web-app-title" content="Saha GNSS" />
+<meta name="apple-mobile-web-app-title" content="Field GNSS" />
 <meta name="theme-color" content="#16264F" />
 <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAE/ElEQVR4nO2d0XHbMBAFZU1qCDqIy4lLdTsu4brIRyaejO1HE5REvLvb/bQlGzgsHyBQJJ9+/vp9AfiK65c/BUAO2AI5QIIcIEEOkCAHSJADJMgBEuQACXKABDlAghwgQQ6QIAdIkAMkyAES5ADJD/2rLsTbq/rVeH65NIbkAAlygAQ5QIIcIEEOkCAHSJADJMgBEuQACXKABDlAghwgQQ6QIAdIntrevGXjTP1nRstz943kmLJhmyauFJfjjkI0FKWmHCc40cGSUnIscaKwJUXkMNGimCLp5TDUoowiieUw16KAIlk3wRKZccnW2sTJcfftim+vW4muGyTJLmq6ZZwOD8z49MbDzYi310R+pJHj8Hg8YjDGv795oFV/35JCkRxyHBiDc6o/jlqSIkISLEhn6z6eX86v+5j/p/6r1Guxc6drD8cx2QBzP3ynlbyn1MfMZxznJcg1uxnL0+IuDfOMkGt2My7ejMx+2MlRyYzsfviuOQpo8bid1o7Jsad86cyYarmVQEZy1DYjox8ucnQwI50fFnL0MSOXHxZytDIjUY/Wy/HtIZKijgf4tl/Lw2OxHG3NSOHH+uRoa4Z/H1fKsTw2UxDrqrRMjuYTSorJxXRa6WOGc3/XyLF9KHhW6tFs93pJeJgmBziwQA5iI0t4kBxgIwexkSg8SA7IIAex4VaHU+VgSzRXDV2Sw+dwcWB4VMNFDjDkPDmYU9JV0iI5TFLUimFQEws5wBPkgNVy8Lz4A2xU5pxlR/fk2K5y9F5Ep7xW9i4UuH/Go2maHAdu4XXpR0c5jo109PPjDDmsynpLY6JKR3KsOXzm8g8tCQ8PxvNLx0sTlqAK/dnRIaw1kcb63ueVarR8O8E2pHslx2zJhs2st4TWcuwZ+9HYj9ZywDbIARLkAAlygKS1HHs+qUahT7OztJaDU/brHwDo802f/Tukl8kXl6xer+TYvykeHmasZfGJN59HnXnOIFH+boImw397Y0aVjuyk17RyS1mHkxnn0FGOAyM9+pmxfs3h/4Cc0VKL1snxDqfs18vR5As1xfaHuicHbIAc4C0HM4tnTc6To/niLmMlLZIDPHGRwyFFfQiPapwqBzNLrhq6JIfP4bKcsKmDkRzgxrXzjd8NCacHB5Ac4CQH4ZEiNkgO8JOD8PCPDd/k6OZHWPZ3mRy2T9o9n3D9NtrK5GDD1LxKptNKn/AI4z4ulqP55BKuE4pLcrT1I7zNsJBjD/X8iAw9spBjzyGSopo72dOX5bHhIkcrPyKJGUZyNPEj8pjhJUd5PyKVGVmvlU33gJzIKbRXckwNeZaKx+52uuluJ0cxPyKtGaZyzPrhqUjMNMzQDOs1x877ZxiuQmJGVpM2Z0qOY7VbniIx2QBnMxLIcaCCSxSJ+X9qbob1tHLjo87eX//QMYijFvqbkUaO2SXIoy2JG5IphRbJ5Lj9aYmf37hznOJ+k1QiM0669/kj8Pz4WkaLNAvSArUeqVqbPjmyRMjIqUUROWwVGZm1KCWHlSIjvxYF5VhryajiRHE5zrRklHOiixz/03a74jCN5PhApTNkD6KvHD73n7cl6yYYnABygAQ5QIIcIEEOkCAHSJADJMgBEuQACXKABDlAghwgQQ6QIAdIOGUPEpIDJMgBEuQACXKABDlAghwgQQ6QIAdIkAMkyAES5AAJcoAEOUCCHCBBDpAgB1wUfwDwaArzz0mFCAAAAABJRU5ErkJggg==" />
 <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAE/ElEQVR4nO2d0XHbMBAFZU1qCDqIy4lLdTsu4brIRyaejO1HE5REvLvb/bQlGzgsHyBQJJ9+/vp9AfiK65c/BUAO2AI5QIIcIEEOkCAHSJADJMgBEuQACXKABDlAghwgQQ6QIAdIkAMkyAES5ADJD/2rLsTbq/rVeH65NIbkAAlygAQ5QIIcIEEOkCAHSJADJMgBEuQACXKABDlAghwgQQ6QIAdIntrevGXjTP1nRstz943kmLJhmyauFJfjjkI0FKWmHCc40cGSUnIscaKwJUXkMNGimCLp5TDUoowiieUw16KAIlk3wRKZccnW2sTJcfftim+vW4muGyTJLmq6ZZwOD8z49MbDzYi310R+pJHj8Hg8YjDGv795oFV/35JCkRxyHBiDc6o/jlqSIkISLEhn6z6eX86v+5j/p/6r1Guxc6drD8cx2QBzP3ynlbyn1MfMZxznJcg1uxnL0+IuDfOMkGt2My7ejMx+2MlRyYzsfviuOQpo8bid1o7Jsad86cyYarmVQEZy1DYjox8ucnQwI50fFnL0MSOXHxZytDIjUY/Wy/HtIZKijgf4tl/Lw2OxHG3NSOHH+uRoa4Z/H1fKsTw2UxDrqrRMjuYTSorJxXRa6WOGc3/XyLF9KHhW6tFs93pJeJgmBziwQA5iI0t4kBxgIwexkSg8SA7IIAex4VaHU+VgSzRXDV2Sw+dwcWB4VMNFDjDkPDmYU9JV0iI5TFLUimFQEws5wBPkgNVy8Lz4A2xU5pxlR/fk2K5y9F5Ep7xW9i4UuH/Go2maHAdu4XXpR0c5jo109PPjDDmsynpLY6JKR3KsOXzm8g8tCQ8PxvNLx0sTlqAK/dnRIaw1kcb63ueVarR8O8E2pHslx2zJhs2st4TWcuwZ+9HYj9ZywDbIARLkAAlygKS1HHs+qUahT7OztJaDU/brHwDo802f/Tukl8kXl6xer+TYvykeHmasZfGJN59HnXnOIFH+boImw397Y0aVjuyk17RyS1mHkxnn0FGOAyM9+pmxfs3h/4Cc0VKL1snxDqfs18vR5As1xfaHuicHbIAc4C0HM4tnTc6To/niLmMlLZIDPHGRwyFFfQiPapwqBzNLrhq6JIfP4bKcsKmDkRzgxrXzjd8NCacHB5Ac4CQH4ZEiNkgO8JOD8PCPDd/k6OZHWPZ3mRy2T9o9n3D9NtrK5GDD1LxKptNKn/AI4z4ulqP55BKuE4pLcrT1I7zNsJBjD/X8iAw9spBjzyGSopo72dOX5bHhIkcrPyKJGUZyNPEj8pjhJUd5PyKVGVmvlU33gJzIKbRXckwNeZaKx+52uuluJ0cxPyKtGaZyzPrhqUjMNMzQDOs1x877ZxiuQmJGVpM2Z0qOY7VbniIx2QBnMxLIcaCCSxSJ+X9qbob1tHLjo87eX//QMYijFvqbkUaO2SXIoy2JG5IphRbJ5Lj9aYmf37hznOJ+k1QiM0669/kj8Pz4WkaLNAvSArUeqVqbPjmyRMjIqUUROWwVGZm1KCWHlSIjvxYF5VhryajiRHE5zrRklHOiixz/03a74jCN5PhApTNkD6KvHD73n7cl6yYYnABygAQ5QIIcIEEOkCAHSJADJMgBEuQACXKABDlAghwgQQ6QIAdIOGUPEpIDJMgBEuQACXKABDlAghwgQQ6QIAdIkAMkyAES5AAJcoAEOUCCHCBBDpAgB1wUfwDwaArzz0mFCAAAAABJRU5ErkJggg==" />
 </head>
 <body>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Saha GNSS — Nokta Toplayıcı</title>
+<title>Field GNSS — Point Collector</title>
 <style>
   :root{
     --bg:#F4F6FB; --bg2:#EAEFF7; --panel:#FFFFFF; --panel2:#F2F5FB;
@@ -184,17 +184,17 @@
 <div id="app">
   <header>
     <span class="dot" id="statusDot"></span>
-    <div class="brand"><b>Saha GNSS</b><span id="crumb">Nokta Toplayıcı</span></div>
-    <button class="iconbtn hide" id="backBtn">‹ Dosyalar</button>
+    <div class="brand"><b>Field GNSS</b><span id="crumb">Point Collector</span></div>
+    <button class="iconbtn hide" id="backBtn">‹ Files</button>
   </header>
 
   <!-- HOME -->
   <main id="home">
     <div class="home-hd">
-      <h1>Dosyalar</h1>
-      <p>Bir dosya oluştur, içine girince GPS alımı başlar.</p>
+      <h1>Files</h1>
+      <p>Create a file — GPS starts when you open it.</p>
     </div>
-    <button class="newbtn" id="newFileBtn">+ Yeni Dosya Oluştur</button>
+    <button class="newbtn" id="newFileBtn">+ New File</button>
     <div id="fileList"></div>
   </main>
 
@@ -202,8 +202,8 @@
   <main id="file" class="hide">
     <div id="permBanner"></div>
 
-    <div class="seg" role="group" aria-label="Koordinat sistemi">
-      <button id="segGeo" data-sys="geo" class="on">WGS84 Coğrafi<b>Enlem / Boylam</b></button>
+    <div class="seg" role="group" aria-label="Coordinate system">
+      <button id="segGeo" data-sys="geo" class="on">WGS84 Geographic<b>Lat / Lon</b></button>
       <button id="segUtm" data-sys="utm">UTM 40N<b>WGS84 · CM 57°E · m</b></button>
     </div>
 
@@ -212,38 +212,38 @@
         <span class="acc-big mono" id="accBig">—</span>
         <span class="acc-unit">± m</span>
       </div>
-      <div class="acc-cap"><span class="qual q-none" id="qual">GPS BEKLENİYOR</span></div>
+      <div class="acc-cap"><span class="qual q-none" id="qual">WAITING FOR GPS</span></div>
       <div class="conv"><i id="convBar"></i></div>
-      <div class="acc-cap"><span class="s mono" id="subInfo" style="font-size:.74rem;color:var(--ink2)">canlı: — · örnek: 0</span></div>
+      <div class="acc-cap"><span class="s mono" id="subInfo" style="font-size:.74rem;color:var(--ink2)">live: — · samples: 0</span></div>
     </div>
 
     <div class="coord-grid" id="coordGrid"><!-- filled by JS --></div>
 
     <div class="save-wrap">
-      <span class="solpill sol-none" id="solPill"><span class="led"></span>FIX YOK <small>çözüm</small></span>
-      <button class="save" id="saveBtn" disabled><span class="pin">◎</span> NOKTA KAYDET</button>
-      <div class="hint" id="saveHint">Telefonu sabit tut, açık gökyüzü altında bekle. Doğruluk <b>yeşile</b> dönünce kaydet — en iyi sonuç için birkaç saniye bekle.</div>
+      <span class="solpill sol-none" id="solPill"><span class="led"></span>NO FIX <small>solution</small></span>
+      <button class="save" id="saveBtn" disabled><span class="pin">◎</span> SAVE POINT</button>
+      <div class="hint" id="saveHint">Hold the phone still under open sky. Wait until accuracy turns <b>green</b>, then save — allow a few seconds for the best result.</div>
     </div>
 
     <div class="adv">
-      <button class="chip" id="winChip">Ortalama<b id="winVal">15 sn</b></button>
-      <button class="chip" id="filtChip">Filtre<b id="filtVal">≤ 25 m</b></button>
+      <button class="chip" id="winChip">Averaging<b id="winVal">15 s</b></button>
+      <button class="chip" id="filtChip">Filter<b id="filtVal">≤ 25 m</b></button>
     </div>
 
-    <div class="sec-hd"><span class="lbl">Kayıtlı Noktalar</span><span class="badge mono" id="ptCount">0</span></div>
+    <div class="sec-hd"><span class="lbl">Saved Points</span><span class="badge mono" id="ptCount">0</span></div>
     <div id="ptList"></div>
 
     <div class="exportbar">
-      <button class="share" id="shareBtn">↗ Paylaş (WhatsApp / Mail)</button>
-      <button id="dlBtn">⬇ .txt İndir</button>
-      <button id="copyBtn">⧉ Kopyala</button>
+      <button class="share" id="shareBtn">↗ Share (WhatsApp / Mail)</button>
+      <button id="dlBtn">⬇ Download .txt</button>
+      <button id="copyBtn">⧉ Copy</button>
     </div>
 
     <div class="note" id="accNote">
-      <b>Doğruluk hakkında:</b> Telefon GNSS'i tek fix'te ~3–5 m verir. Bu uygulama sabit noktada çok sayıda
-      fix'i <b>ağırlıklı ortalar</b> ve kötü ölçümleri eler → gösterilen ± değeri iyileşir. Değer <b>yeşile</b>
-      dönünce kaydet. Datum: <b>WGS84</b> · UTM <b>Zone 40N</b>, Merkez Meridyen <b>57°E</b>, metre.
-      cm doğruluk için harici RTK/NTRIP alıcı gerekir.
+      <b>About accuracy:</b> A phone GNSS gives ~3–5 m on a single fix. This app takes many fixes at a static
+      point, <b>weight-averages</b> them and rejects outliers → the shown ± value improves. Save once the value
+      turns <b>green</b>. Datum: <b>WGS84</b> · UTM <b>Zone 40N</b>, Central Meridian <b>57°E</b>, meters.
+      cm accuracy needs an external RTK/NTRIP receiver.
     </div>
   </main>
 
@@ -254,8 +254,8 @@
       <input class="minput" id="mInput" autocomplete="off" />
       <div class="mmsg hide" id="mMsg"></div>
       <div class="mrow">
-        <button class="mbtn" id="mCancel">İptal</button>
-        <button class="mbtn ok" id="mOk">Tamam</button>
+        <button class="mbtn" id="mCancel">Cancel</button>
+        <button class="mbtn ok" id="mOk">OK</button>
       </div>
     </div>
   </div>
@@ -287,14 +287,14 @@
   function askText(title,value,ph){
     _mIsInput=true;_mTitle.textContent=title;_mInput.classList.remove("hide");
     _mInput.value=value||"";_mInput.placeholder=ph||"";_mMsg.classList.add("hide");
-    _mOk.textContent="Kaydet";_mOk.className="mbtn ok";_mEl.classList.remove("hide");
+    _mOk.textContent="Save";_mOk.className="mbtn ok";_mEl.classList.remove("hide");
     setTimeout(function(){_mInput.focus();_mInput.select()},60);
     return new Promise(function(r){_mResolve=r});
   }
   function askConfirm(msg,okText,danger){
-    _mIsInput=false;_mTitle.textContent="Onay";_mInput.classList.add("hide");
+    _mIsInput=false;_mTitle.textContent="Confirm";_mInput.classList.add("hide");
     _mMsg.textContent=msg;_mMsg.classList.remove("hide");
-    _mOk.textContent=okText||"Sil";_mOk.className="mbtn "+(danger===false?"ok":"danger");
+    _mOk.textContent=okText||"Delete";_mOk.className="mbtn "+(danger===false?"ok":"danger");
     _mEl.classList.remove("hide");
     return new Promise(function(r){_mResolve=r});
   }
@@ -353,7 +353,7 @@
 
   /* ---------- geolocation ---------- */
   function startGeo(){
-    if(!geo.supported){showPerm("Bu cihaz/tarayıcı konum servisini desteklemiyor.");return}
+    if(!geo.supported){showPerm("This device/browser does not support location services.");return}
     geo.buf=[];geo.last=null;
     clearPerm();
     geo.watchId=navigator.geolocation.watchPosition(function(pos){
@@ -364,10 +364,10 @@
       clearPerm();
       renderLive();
     },function(err){
-      var m="Konum alınamadı.";
-      if(err.code===1)m="Konum izni reddedildi. Tarayıcı ayarlarından bu sayfaya konum iznini aç ve tekrar dene.";
-      else if(err.code===2)m="Konum servisi kapalı veya sinyal yok. Cihaz konumunu (GPS) aç, açık alana çık.";
-      else if(err.code===3)m="Konum zaman aşımı. Açık gökyüzü altında tekrar dene.";
+      var m="Location unavailable.";
+      if(err.code===1)m="Location permission denied. Allow location for this page in browser settings and try again.";
+      else if(err.code===2)m="Location off or no signal. Turn on device location (GPS) and move to open sky.";
+      else if(err.code===3)m="Location timeout. Try again under open sky.";
       showPerm(m);
       document.getElementById("statusDot").classList.remove("live");
     },{enableHighAccuracy:true,maximumAge:0,timeout:27000});
@@ -377,7 +377,7 @@
 
   function showPerm(msg){
     var b=document.getElementById("permBanner");
-    b.innerHTML='<div class="banner err">'+msg+'<br><button id="retryGeo">Tekrar Dene</button></div>';
+    b.innerHTML='<div class="banner err">'+msg+'<br><button id="retryGeo">Retry</button></div>';
     document.getElementById("retryGeo").onclick=function(){clearPerm();stopGeo();startGeo()};
   }
   function clearPerm(){var b=document.getElementById("permBanner");if(b)b.innerHTML=""}
@@ -389,14 +389,14 @@
       statusDot=document.getElementById("statusDot");
 
   function qClass(a){return a<=5?"q-good":a<=15?"q-warn":"q-crit"}
-  function qText(a){return a<=5?"İYİ — KAYDEDİLEBİLİR":a<=15?"ORTA — BEKLE":"ZAYIF — BEKLE"}
+  function qText(a){return a<=5?"GOOD — READY":a<=15?"FAIR — WAIT":"POOR — WAIT"}
   var solPill=document.getElementById("solPill");
-  function solOf(a){return a<=3?{k:"fix",t:"FIX"}:a<=8?{k:"float",t:"FLOAT"}:{k:"single",t:"SINGLE"}}
+  function solOf(a){return a<=5?{k:"fix",t:"FIX"}:a<=15?{k:"float",t:"FLOAT"}:{k:"single",t:"SINGLE"}}
   function setSol(a){
-    if(a==null){solPill.className="solpill sol-none";solPill.innerHTML='<span class="led"></span>FIX YOK <small>çözüm</small>';return}
+    if(a==null){solPill.className="solpill sol-none";solPill.innerHTML='<span class="led"></span>NO FIX <small>solution</small>';return}
     var s=solOf(a);
     solPill.className="solpill sol-"+s.k;
-    solPill.innerHTML='<span class="led"></span>'+s.t+' <small>çözüm · ±'+(a<10?a.toFixed(1):Math.round(a))+'m</small>';
+    solPill.innerHTML='<span class="led"></span>'+s.t+' <small>solution · ±'+(a<10?a.toFixed(1):Math.round(a))+'m</small>';
   }
 
   function fmtGeo(lat,lon){return lat.toFixed(7)+"°, "+lon.toFixed(7)+"°"}
@@ -404,8 +404,8 @@
     var a=computeAvg();
     if(!a){
       statusDot.classList.remove("live");
-      accBig.textContent="—";qual.className="qual q-none";qual.textContent="GPS BEKLENİYOR";
-      saveBtn.disabled=true;convBar.style.width="0";subInfo.textContent="canlı: — · örnek: 0";
+      accBig.textContent="—";qual.className="qual q-none";qual.textContent="WAITING FOR GPS";
+      saveBtn.disabled=true;convBar.style.width="0";subInfo.textContent="live: — · samples: 0";
       setSol(null);renderCoord(null);return;
     }
     statusDot.classList.add("live");
@@ -413,25 +413,25 @@
     qual.className="qual "+qClass(a.acc);qual.textContent=qText(a.acc);
     var conv=Math.max(0,Math.min(1,(15-a.acc)/13)); // 2m->~1, 15m->0
     convBar.style.width=(conv*100).toFixed(0)+"%";
-    subInfo.textContent="canlı: ±"+(a.raw!=null?a.raw.toFixed(1):"—")+" m · örnek: "+a.n+" · yayılım σ "+a.sigma.toFixed(2)+" m";
+    subInfo.textContent="live: ±"+(a.raw!=null?a.raw.toFixed(1):"—")+" m · samples: "+a.n+" · spread σ "+a.sigma.toFixed(2)+" m";
     setSol(a.acc);
     saveBtn.disabled=false;
     renderCoord(a);
   }
   function renderCoord(a){
-    if(!a){coordGrid.innerHTML='<div class="cell full"><div class="lbl">Konum</div><div class="v">bekleniyor…</div></div>';return}
+    if(!a){coordGrid.innerHTML='<div class="cell full"><div class="lbl">Position</div><div class="v">waiting…</div></div>';return}
     if(state.sys==="geo"){
       coordGrid.innerHTML=
-        cell("Enlem (Lat)",a.lat.toFixed(7)+"°")+
-        cell("Boylam (Lon)",a.lon.toFixed(7)+"°")+
-        cell("Yükseklik (elipsoidal)",a.alt!=null?a.alt.toFixed(2)+" m":"—",true);
+        cell("Latitude",a.lat.toFixed(7)+"°")+
+        cell("Longitude",a.lon.toFixed(7)+"°")+
+        cell("Height (ellipsoidal)",a.alt!=null?a.alt.toFixed(2)+" m":"—",true);
     }else{
       var u=toUTM(a.lat,a.lon);
       coordGrid.innerHTML=
-        cell("Doğu / Easting (m)",u.E.toFixed(3))+
-        cell("Kuzey / Northing (m)",u.N.toFixed(3))+
+        cell("Easting (m)",u.E.toFixed(3))+
+        cell("Northing (m)",u.N.toFixed(3))+
         cell("Zone",u.zone+u.hemi+" · CM "+u.cm+"°E")+
-        cell("Yükseklik (elipsoidal)",a.alt!=null?a.alt.toFixed(2)+" m":"—");
+        cell("Height (ellipsoidal)",a.alt!=null?a.alt.toFixed(2)+" m":"—");
     }
   }
   function cell(l,v,full){return '<div class="cell'+(full?' full':'')+'"><div class="lbl">'+l+'</div><div class="v">'+v+'</div></div>'}
@@ -439,19 +439,19 @@
   /* ---------- home ---------- */
   function renderHome(){
     var list=document.getElementById("fileList");
-    if(!state.files.length){list.innerHTML='<div class="empty">Henüz dosya yok.<br>Yukarıdan yeni bir dosya oluştur.</div>';return}
+    if(!state.files.length){list.innerHTML='<div class="empty">No files yet.<br>Create a new file above.</div>';return}
     list.innerHTML="";
     state.files.slice().reverse().forEach(function(f){
       var d=document.createElement("div");d.className="filecard";
       d.innerHTML='<div class="fi"><div class="fn"></div><div class="fm"></div></div>'+
         '<span class="badge mono">'+f.points.length+'</span>'+
-        '<button class="del" aria-label="Sil">🗑</button>';
+        '<button class="del" aria-label="Delete">🗑</button>';
       d.querySelector(".fn").textContent=f.name;
-      d.querySelector(".fm").textContent=new Date(f.created).toLocaleString("tr-TR")+" · "+f.points.length+" nokta";
+      d.querySelector(".fm").textContent=new Date(f.created).toLocaleString("en-GB")+" · "+f.points.length+" points";
       d.querySelector(".fi").onclick=function(){openFile(f.id)};
       d.querySelector(".badge").onclick=function(){openFile(f.id)};
       d.querySelector(".del").onclick=function(ev){ev.stopPropagation();
-        askConfirm('"'+f.name+'" dosyası silinsin mi? Bu geri alınamaz.').then(function(ok){
+        askConfirm('Delete file "'+f.name+'"? This cannot be undone.').then(function(ok){
           if(ok){state.files=state.files.filter(function(x){return x.id!==f.id});saveFiles();renderHome();}});};
       list.appendChild(d);
     });
@@ -473,7 +473,7 @@
     document.getElementById("file").classList.add("hide");
     document.getElementById("home").classList.remove("hide");
     document.getElementById("backBtn").classList.add("hide");
-    document.getElementById("crumb").textContent="Nokta Toplayıcı";
+    document.getElementById("crumb").textContent="Point Collector";
     renderHome();
   }
   function syncSeg(){
@@ -483,7 +483,7 @@
   function renderPts(){
     var el=document.getElementById("ptList"),f=state.cur;
     document.getElementById("ptCount").textContent=f.points.length;
-    if(!f.points.length){el.innerHTML='<div class="empty" style="padding:22px">Bu dosyada nokta yok.<br>Konumdayken “Nokta Kaydet”e bas.</div>';return}
+    if(!f.points.length){el.innerHTML='<div class="empty" style="padding:22px">No points in this file.<br>Tap “Save Point” while positioned.</div>';return}
     el.innerHTML="";
     f.points.forEach(function(p,i){
       var coord;
@@ -494,20 +494,20 @@
         '<div class="pd"><div class="pn"></div><div class="pc"></div></div>'+
         '<span class="pa" style="color:'+(p.acc<=5?"var(--good)":p.acc<=15?"var(--warn)":"var(--crit)")+'">±'+
           (p.acc<10?p.acc.toFixed(1):Math.round(p.acc))+'m</span>'+
-        '<button class="del" aria-label="Sil">🗑</button>';
+        '<button class="del" aria-label="Delete">🗑</button>';
       d.querySelector(".pn").textContent=p.name;
       d.querySelector(".pc").textContent=coord+"  · n"+p.n;
       d.querySelector(".pn").onclick=function(){renamePt(p)};
       d.querySelector(".del").onclick=function(){
-        askConfirm(p.name+" silinsin mi?").then(function(ok){
+        askConfirm("Delete "+p.name+"?").then(function(ok){
           if(ok){f.points=f.points.filter(function(x){return x!==p});saveFiles();renderPts();}});};
       el.appendChild(d);
     });
   }
-  function renamePt(p){askText("Nokta adı",p.name,"").then(function(n){if(n!=null&&n.trim()){p.name=n.trim();saveFiles();renderPts();}})}
+  function renamePt(p){askText("Point name",p.name,"").then(function(n){if(n!=null&&n.trim()){p.name=n.trim();saveFiles();renderPts();}})}
 
   function savePoint(){
-    var a=computeAvg();if(!a){toast("Henüz geçerli GPS fix'i yok — açık alanda bekle");return}
+    var a=computeAvg();if(!a){toast("No valid GPS fix yet — wait in the open");return}
     var f=state.cur;
     var name="P"+String(f.points.length+1).padStart(3,"0");
     f.points.push({name:name,lat:a.lat,lon:a.lon,alt:a.alt,acc:a.acc,sigma:a.sigma,n:a.n,sol:solOf(a.acc).t,t:Date.now()});
@@ -515,21 +515,21 @@
     // haptic + flash
     if(navigator.vibrate)navigator.vibrate(35);
     saveBtn.style.background="var(--good)";var pin=saveBtn.querySelector(".pin");
-    saveBtn.childNodes[1].nodeValue=" KAYDEDİLDİ ✓";
-    setTimeout(function(){saveBtn.style.background="";saveBtn.childNodes[1].nodeValue=" NOKTA KAYDET"},900);
+    saveBtn.childNodes[1].nodeValue=" SAVED ✓";
+    setTimeout(function(){saveBtn.style.background="";saveBtn.childNodes[1].nodeValue=" SAVE POINT"},900);
   }
 
   /* ---------- export ---------- */
   function buildText(){
     var f=state.cur,L=[];
-    L.push("SAHA GNSS — NOKTA DOSYASI");
-    L.push("Dosya      : "+f.name);
-    L.push("Tarih      : "+new Date().toLocaleString("tr-TR"));
-    L.push("Datum      : WGS84");
-    L.push("Sistemler  : WGS84 Cografi (Lat/Lon) + UTM Zone 40N, CM 57 E, metre");
-    L.push("Nokta      : "+f.points.length);
-    L.push("".padEnd(78,"-"));
-    L.push(["No","Ad","Enlem","Boylam","Easting","Northing","H(m)","±m","Cozum","n","Zaman"].join("\t"));
+    L.push("FIELD GNSS — POINT FILE");
+    L.push("File     : "+f.name);
+    L.push("Date     : "+new Date().toLocaleString("en-GB"));
+    L.push("Datum    : WGS84");
+    L.push("Systems  : WGS84 Geographic (Lat/Lon) + UTM Zone 40N, CM 57 E, meter");
+    L.push("Points   : "+f.points.length);
+    L.push("".padEnd(84,"-"));
+    L.push(["No","Name","Latitude","Longitude","Easting","Northing","H(m)","+/-m","Solution","n","Time"].join("\t"));
     f.points.forEach(function(p,i){
       var u=toUTM(p.lat,p.lon);
       L.push([
@@ -537,22 +537,22 @@
         u.E.toFixed(3), u.N.toFixed(3),
         p.alt!=null?p.alt.toFixed(2):"-",
         (p.acc<10?p.acc.toFixed(2):p.acc.toFixed(0)),
-        p.sol||"-", p.n, new Date(p.t).toLocaleString("tr-TR")
+        p.sol||"-", p.n, new Date(p.t).toLocaleString("en-GB")
       ].join("\t"));
     });
-    L.push("".padEnd(78,"-"));
+    L.push("".padEnd(84,"-"));
     L.push("UTM Zone 40N: Central Meridian 57 E, False Easting 500000 m, k0=0.9996.");
-    L.push("Uretildi: Saha GNSS (telefon GNSS, agirlikli ortalama).");
+    L.push("Generated by Field GNSS (phone GNSS, weighted average).");
     return L.join("\n");
   }
-  function safeName(){return (state.cur.name||"noktalar").replace(/[^\w\-.]+/g,"_")+".txt"}
+  function safeName(){return (state.cur.name||"points").replace(/[^\w\-.]+/g,"_")+".txt"}
   function download(){
     var blob=new Blob([buildText()],{type:"text/plain;charset=utf-8"});
     var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=safeName();
     document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1500);
   }
   function share(){
-    if(!state.cur.points.length){toast("Önce en az bir nokta kaydet");return}
+    if(!state.cur.points.length){toast("Save at least one point first");return}
     var text=buildText(),fname=safeName();
     var file=null;
     try{file=new File([text],fname,{type:"text/plain"})}catch(e){}
@@ -563,31 +563,31 @@
     }else{
       // desktop / unsupported: offer WhatsApp or download
       var enc=encodeURIComponent(text.slice(0,1600));
-      askConfirm("Native paylaşım yok. WhatsApp ile aç? (İptal = .txt indir)","WhatsApp",false).then(function(ok){
+      askConfirm("No native share. Open WhatsApp? (Cancel = download .txt)","WhatsApp",false).then(function(ok){
         if(ok)window.open("https://wa.me/?text="+enc,"_blank");else download();
       });
     }
   }
   function copy(){
     var t=buildText();
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast("Kopyalandı")},function(){fallbackCopy(t)})}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast("Copied")},function(){fallbackCopy(t)})}
     else fallbackCopy(t);
   }
-  function fallbackCopy(t){var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("Kopyalandı")}catch(e){}ta.remove()}
+  function fallbackCopy(t){var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("Copied")}catch(e){}ta.remove()}
   function toast(m){var d=document.createElement("div");d.textContent=m;
     d.style.cssText="position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--panel2);color:var(--ink);border:1px solid var(--line);padding:10px 16px;border-radius:10px;font-size:.85rem;z-index:50";
     document.body.appendChild(d);setTimeout(function(){d.remove()},1400)}
 
   /* ---------- settings chips ---------- */
   function cycleWin(){var opts=[10000,15000,30000,60000,120000];var i=(opts.indexOf(state.win)+1)%opts.length;state.win=opts[i];
-    document.getElementById("winVal").textContent=(state.win/1000)+" sn";saveSett()}
+    document.getElementById("winVal").textContent=(state.win/1000)+" s";saveSett()}
   function cycleFilt(){var opts=[10,25,50,100];var i=(opts.indexOf(state.filt)+1)%opts.length;state.filt=opts[i];
     document.getElementById("filtVal").textContent="≤ "+state.filt+" m";saveSett()}
 
   /* ---------- wire up ---------- */
   document.getElementById("newFileBtn").onclick=function(){
-    askText("Yeni Dosya","","ör. YAS-Kontrol-01").then(function(n){
-      if(n==null)return; n=n.trim(); if(!n){toast("Dosya adı boş olamaz");return}
+    askText("New File","","e.g. YAS-Control-01").then(function(n){
+      if(n==null)return; n=n.trim(); if(!n){toast("File name can't be empty");return}
       var f={id:uid(),name:n,created:Date.now(),points:[]};
       state.files.push(f);saveFiles();openFile(f.id);
     });
@@ -608,7 +608,7 @@
   /* ---------- init ---------- */
   load();
   initModal();
-  document.getElementById("winVal").textContent=(state.win/1000)+" sn";
+  document.getElementById("winVal").textContent=(state.win/1000)+" s";
   document.getElementById("filtVal").textContent="≤ "+state.filt+" m";
   syncSeg();renderHome();
 })();
